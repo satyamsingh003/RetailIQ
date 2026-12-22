@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# Data
+data/
+*.parquet
+*.csv
+*.xlsx
+
+# ML
+mlruns/
+artifacts/
+models/
+
+# Logs
+logs/
+*.log
+
+# Docker / local state
+.DS_Store
+*.pid
